@@ -5,7 +5,10 @@ import Foundation
             ["id": "netflix", "title": "Localized title"],
             ["id": "youtube.leanback.v4", "title": "YouTube"],
             ["id": "apple.variant", "title": "Apple TV"],
+            ["id": "mubi.variant", "title": "MUBI"],
             ["id": "unrelated", "title": "YouTube Music"]]
+        assert(TVApp.mubi.installedID(in: apps) == "mubi.variant")
+        assert(TVApp.mubi.installedID(in: []) == nil)
         assert(TVApp.netflix.installedID(in: apps) == "netflix")
         assert(TVApp.youtube.installedID(in: apps) == "youtube.leanback.v4")
         assert(TVApp.appleTV.installedID(in: apps) == "apple.variant")
